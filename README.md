@@ -5,6 +5,7 @@ Core algorithms, data structures, and problem-solving implementations written in
 ## Contents
 
 - `hello_world.c` — Basic standard input/output structure.
+- `temperature_converter.c` — Temperature unit converter (Celsius, Fahrenheit, Kelvin).
 
 ## Compilation
 
