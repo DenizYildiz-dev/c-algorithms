@@ -8,6 +8,7 @@ Core algorithms, data structures, and problem-solving implementations written in
 - `temperature_converter.c` — Temperature unit converter (Celsius, Fahrenheit, Kelvin).
 - `calculator.c` — Basic four-function calculator using switch-case.
 - `day_name.c` — Prints day name and weekday/weekend info (1-7) using switch-case.
+- `loop_examples.c` — Basic loop structures (while, for, and do-while) in C.
 
 ## Compilation
 
