@@ -11,6 +11,7 @@ Core algorithms, data structures, and problem-solving implementations written in
 - `loop_examples.c` — Basic loop structures (while, for, and do-while) in C.
 - `even_numbers_sum.c` — Prints and sums even numbers up to a given limit using do-while and continue.
 - `grade_calculator.c` — Calculates letter grades and average for five exam scores with input validation.
+- `atm_menu.c` — Interactive ATM menu simulation using do-while, switch-case, and input validation.
 
 ## Compilation
 
