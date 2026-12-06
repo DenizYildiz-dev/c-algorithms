@@ -12,7 +12,7 @@ Core algorithms, data structures, and problem-solving implementations written in
 - `even_numbers_sum.c` — Prints and sums even numbers up to a given limit using do-while and continue.
 - `grade_calculator.c` — Calculates letter grades and average for five exam scores with input validation.
 - `atm_menu.c` — Interactive ATM menu simulation using do-while, switch-case, and input validation.
-
+- `reverse_number.c` — Reverses the digits of a given integer using a while loop.
 ## Compilation
 
 To compile and run any file locally using GCC:
