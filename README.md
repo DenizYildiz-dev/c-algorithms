@@ -14,6 +14,7 @@ Core algorithms, data structures, and problem-solving implementations written in
 - `atm_menu.c` — Interactive ATM menu simulation using do-while, switch-case, and input validation.
 - `reverse_number.c` — Reverses the digits of a given integer using a while loop.
 - `palindrome_number.c` — Checks if a number is a palindrome while calculating its digit count, digit sum, and reverse.
+- `digit_analysis.c` — Analyzes positive integers by calculating digit count, digit sum, reverse, and tracking total palindrome statistics.
 ## Compilation
 
 To compile and run any file locally using GCC:
